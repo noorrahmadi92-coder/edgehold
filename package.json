@@ -1,0 +1,10 @@
+{
+  "name": "edgehold",
+  "private": true,
+  "type": "module",
+  "description": "EDGEHOLD — a make.fun Make Minecraft bounty entry (game/ is the entry; main.ts hands it in)",
+  "scripts": {
+    "serve": "node serve.ts",
+    "build": "mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}

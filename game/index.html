@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EDGEHOLD — the island is falling, build outward</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3 29 16 16 29 3 16Z' fill='%238ff0ff'/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; height: 100%; background: #060a12; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game {
+    display: block;
+    width: min(100vw, 177.7778vh);
+    height: min(56.25vw, 100vh);
+    background: #060a12;
+    outline: none;
+    touch-action: none;
+    cursor: crosshair;
+    box-shadow: 0 0 90px rgba(0, 0, 0, 0.75);
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="EDGEHOLD: mine and build on a floating island that crumbles at its edges while you bridge the void to light three beacons"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
